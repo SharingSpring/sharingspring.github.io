@@ -121,6 +121,28 @@ center:
 
 # Paragraph that was above "I sincerely..." 
 #    When you are ready to begin, simply request a session by visiting the “[Book Now](/en/booking)” page on this website. After your inquiry, you will receive a welcome email with guidance on the next steps, helping us both feel prepared for our first session together.
+
+############### 센터 소개 ##############
+mission:
+  enable: true
+  image: 'images/image_mission.jpeg'
+  # image_room: 'images/image_mission3.png'
+  # title: "About SharingSpring"
+  content: |
+   <strong>The Heart Behind Sharing Spring</strong>
+   
+   The quiet mission behind Sharing Spring is to share life and hope beyond the therapy room. We seek to explore unconventional and meaningful ways to challenge prevailing social norms and deeply rooted stigma surrounding mental health and seeking psychological support in South Korea.
+   
+   <strong>Introducing Spring-Spotting</strong>
+   
+   Spring-Spotting is the name of Sharing Spring’s very first pilot community outreach program. Envisioned as a series of seasonal gatherings, the program will unfold in winter and continue through spring, summer, and fall.
+   
+   These events are not intended to replace or provide alternatives to individual or group therapy. Rather, each gathering will offer a 50-minute, small-group activity facilitated by Michelle, creating an opportunity for participants to experience human connection and a sense of community, with shared space and individual experiences serving as common denominators.
+   
+   Further details and upcoming announcements will be shared through Sharing Spring’s Threads account.
+
+
+
 ############## FAQ. ##################
 faq:
   enable: true
