@@ -38,7 +38,7 @@ experience:
   enable: true
   title: '상담이력'
   experience_list:
-    - name: 글로벌 기업상담사
+    - name: EAP 상담사
       company: Spring Health 
       duration: '2026년 8월 - 현재 '
       # content: I make websites.
